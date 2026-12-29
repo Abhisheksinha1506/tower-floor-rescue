@@ -8,6 +8,9 @@ Clear a captured tower floor by floor in top-down twin-stick action: fists, exti
 
 **Play it:** https://tower-floor-rescue.vercel.app
 
+
+![tower-floor-rescue Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Three lone-hero weapons** — fists (unlimited, short range),

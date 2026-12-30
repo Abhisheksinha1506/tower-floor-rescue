@@ -8,29 +8,7 @@ Clear a captured tower floor by floor in top-down twin-stick action: fists, exti
 
 **Play it:** https://tower-floor-rescue.vercel.app
 
-![tower-floor-rescue Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, fx.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["begin, layer, paintLobby, paintCorridor"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Three.js"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Tower Floor Rescue](docs/screenshot.jpg)
 
 ## Features
 
